@@ -17,7 +17,11 @@ Feel free to browse, copy, or adapt the code if you find it useful.
 
 Choose a demo below, then follow the installation and run instructions in that demo's `README.md`. Run its commands from the demo directory. The Go demos require Go 1.22+, the JavaScript and TypeScript demos require Node.js 20+, and the Python demos require Python 3.10+.
 
-If you use VS Code, install the [YINI Syntax Highlighting extension](https://marketplace.visualstudio.com/items?itemName=yini-lang.yini-syntax-highlighting) to highlight `.yini` files.
+**Editing the examples:** Install the
+[YINI Syntax Highlighting extension for VS Code](https://marketplace.visualstudio.com/items?itemName=yini-lang.yini-syntax-highlighting)
+to highlight the `.yini` files in these demos. For Notepad++ or an editor that
+supports TextMate grammars, see the
+[manual installation instructions](https://github.com/YINI-lang/yini-syntax-highlighting#usage).
 
 ---
 
