@@ -1,0 +1,9 @@
+{
+    "name": "yini-lang/yini-demo-php-medium",
+    "description": "A medium example of reading a YINI configuration file in PHP",
+    "type": "project",
+    "license": "MIT",
+    "require": {
+        "yini-lang/yini-parser-php": "0.1.0"
+    }
+}

@@ -14,7 +14,7 @@ require __DIR__ . '/vendor/autoload.php';
 $parser = new Parser();
 
 try {
-    $result = $parser->load(__DIR__ . '/config.yini', strict: true);
+    $result = $parser->load(__DIR__ . '/config.yini');
 } catch (FileReadException | ParseException $error) {
     fwrite(STDERR, $error->getMessage() . PHP_EOL);
     exit(1);

@@ -20,10 +20,11 @@ Start here to load a `config.yini` file and print a few values. Try changing the
 
 ### Medium demos
 
-Explore a larger `settings.yini` file with nested sections, arrays, inline objects, and section names with spaces. The Go demo parses the same file in strict and lenient modes. Some JavaScript and TypeScript demos also show how to pass parser options and read metadata.
+Explore a larger `settings.yini` file with nested sections, arrays, inline objects, and section names with spaces. The Go and PHP demos parse the same file in strict and lenient modes. Some JavaScript and TypeScript demos also show how to pass parser options and read metadata.
 
 - [Go](./go/medium/)
 - [Python](./python/medium/)
+- [PHP](./php/medium/)
 - JavaScript ([CommonJS](./js-cjs/medium/), [ESM](./js-esm/medium/))
 - TypeScript ([CommonJS](./ts-cjs/medium/), [ESM](./ts-esm/medium/))
 

@@ -6,6 +6,8 @@ This file tracks meaningful user-facing changes, such as major content updates, 
 
 ## 2026 Dec
 
+- Added a [PHP medium demo](./php/medium/) that reads nested settings, arrays, and inline objects, prints formatted JSON, and demonstrates lenient and strict parsing.
+- Updated the PHP basic demo to use the parser's default lenient mode.
 - Added a [PHP basic demo](./php/basic/) that installs `yini-lang/yini-parser-php` 0.1.0 with Composer, reads a sample YINI file in strict mode, and prints selected application and server settings.
 
 ## 2026 Oct

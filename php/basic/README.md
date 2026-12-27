@@ -2,7 +2,7 @@
 
 This directory contains a simple demo showing how to read a [YINI configuration file](./config.yini) with the [official PHP parser](https://github.com/YINI-lang/yini-parser-php).
 
-The example in [main.php](./main.php) loads `config.yini` and prints selected application and server settings. It uses strict mode, which requires one top-level section and an `/END` line at the end of the file.
+The example in [main.php](./main.php) loads `config.yini` and prints selected application and server settings. It uses the parser's default lenient mode.
 
 ## Usage
 
