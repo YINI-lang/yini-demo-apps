@@ -1,0 +1,15 @@
+{
+    "name": "yini-lang/yini-demo-php-basic",
+    "description": "A basic example of reading a YINI configuration file in PHP",
+    "type": "project",
+    "license": "MIT",
+    "repositories": [
+        {
+            "type": "git",
+            "url": "https://github.com/YINI-lang/yini-parser-php.git"
+        }
+    ],
+    "require": {
+        "yini-lang/yini-parser-php": "0.1.0"
+    }
+}

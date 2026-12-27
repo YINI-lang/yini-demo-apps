@@ -4,6 +4,10 @@
 
 This file tracks meaningful user-facing changes, such as major content updates, new demos, new documentation pages, etc.
 
+## 2026 Dec
+
+- Added a [PHP basic demo](./php/basic/) that installs `yini-lang/yini-parser-php` 0.1.0 with Composer, reads a sample YINI file in strict mode, and prints selected application and server settings.
+
 ## 2026 Oct
 
 - Updated JavaScript and TypeScript demos to `yini-parser` 1.7.0.

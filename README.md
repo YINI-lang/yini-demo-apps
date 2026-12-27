@@ -1,107 +1,61 @@
 # YINI Config Demo Apps
 
-This repository contains **example projects showing how to use YINI configuration files** with the official YINI parsers for Go, Python, and TypeScript/JavaScript.
-
-Official parser versions used by these demos:
-- [yini-parser](https://pypi.org/project/yini-parser/1.0.0rc2/) for Python: `1.0.0rc2`
-- [yini-parser](https://www.npmjs.com/package/yini-parser/v/2.0.0) for JavaScript and TypeScript: `2.0.0`
-- [yini-parser-go](https://github.com/YINI-lang/yini-parser-go) for Go: `v1.0.0-beta.1`
-
-These examples are intentionally kept **clear, minimal, and practical** so they are easy to read, learn from, and adapt.
-
-Feel free to browse, copy, or adapt the code if you find it useful.
+Try reading a YINI configuration file in Go, Python, PHP, JavaScript, or TypeScript. Each demo is a small, runnable example that uses an official YINI parser and gives you a starting point for your own app.
 
 ---
 
 ## Getting started
 
-Choose a demo below, then follow the installation and run instructions in that demo's `README.md`. Run its commands from the demo directory. The Go demos require Go 1.22+, the JavaScript and TypeScript demos require Node.js 20+, and the Python demos require Python 3.10+.
+Pick a demo in a language you know. Its README walks you through what to install and which commands to run from the demo directory.
 
-**Editing the examples:** Install the
-[YINI Syntax Highlighting extension for VS Code](https://marketplace.visualstudio.com/items?itemName=yini-lang.yini-syntax-highlighting)
-to highlight the `.yini` files in these demos. For Notepad++ or an editor that
-supports TextMate grammars, see the
-[manual installation instructions](https://github.com/YINI-lang/yini-syntax-highlighting#usage).
+### Basic demos
+
+Start here to load a `config.yini` file and print a few values. Try changing the app name in the config, then run the demo again to see your edit in the output.
+
+- [Go](./go/basic/)
+- [Python](./python/basic/)
+- [PHP](./php/basic/)
+- JavaScript ([CommonJS](./js-cjs/basic/), [ESM](./js-esm/basic/))
+- TypeScript ([CommonJS](./ts-cjs/basic/), [ESM](./ts-esm/basic/))
+
+### Medium demos
+
+Explore a larger `settings.yini` file with nested sections, arrays, inline objects, and section names with spaces. The Go demo parses the same file in strict and lenient modes. Some JavaScript and TypeScript demos also show how to pass parser options and read metadata.
+
+- [Go](./go/medium/)
+- [Python](./python/medium/)
+- JavaScript ([CommonJS](./js-cjs/medium/), [ESM](./js-esm/medium/))
+- TypeScript ([CommonJS](./ts-cjs/medium/), [ESM](./ts-esm/medium/))
+
+---
+
+## Requirements and parser versions
+
+| Language | What you need | Parser version |
+| --- | --- | --- |
+| Go | Go 1.22+ | [`yini-parser-go` v1.0.0-beta.1](https://github.com/YINI-lang/yini-parser-go) |
+| Python | Python 3.10+ | [`yini-parser` 1.0.0rc2](https://pypi.org/project/yini-parser/1.0.0rc2/) |
+| PHP | 64-bit PHP 8.3+ with `mbstring`, Composer, and Git | [`yini-lang/yini-parser-php` 0.1.0](https://github.com/YINI-lang/yini-parser-php/tree/v0.1.0) |
+| JavaScript and TypeScript | Node.js 20+ | [`yini-parser` 2.0.0](https://www.npmjs.com/package/yini-parser/v/2.0.0) |
 
 ---
 
 ## What is YINI?
 
-YINI is a human-readable text format for representing structured information. It is designed to be **clear, predictable, and easy for humans to read and write**, while still being precise for machines to process.
-
-It is suitable for:
-- Configuration files.
-- Application settings.
-- Structured data files.
-- Developer-friendly alternatives to JSON, XML, YAML, or TOML.
-
-- Learn more: [https://yini-lang.org](https://yini-lang.org/?utm_source=github&utm_medium=referral&utm_campaign=yini_demos&utm_content=readme)
-- Specification: https://github.com/YINI-lang/YINI-spec
+YINI is a human-readable format for configuration files and structured data. It groups related settings into sections, so values such as a server's host, port, and TLS settings are easy to find and edit. For syntax and format details, see the [YINI specification](https://github.com/YINI-lang/YINI-spec).
 
 ---
 
-## Basic demos
+## Editing the examples
 
-These examples show the **simplest possible way** to load and read a YINI file.
-
-### Go
-- **Go 1.22+**:
-  [/go/basic](./go/basic/)
-
-### Python
-- **Python 3.10+**:
-  [/python/basic](./python/basic/)
-
-### JavaScript
-- **JavaScript (CommonJS)** (using `require`):
-  [/js-cjs/basic](./js-cjs/basic/)
-- **JavaScript (ESM)** (using `import`):
-  [/js-esm/basic](./js-esm/basic/)
-
-### TypeScript
-- **TypeScript (CommonJS)** (compiled to CommonJS):
-  [/ts-cjs/basic](./ts-cjs/basic/)
-- **TypeScript (ESM)** (using `import`):
-  [/ts-esm/basic](./ts-esm/basic/)
+You can copy and adapt any of the examples. For syntax highlighting in `.yini` files, install the [YINI extension for VS Code](https://marketplace.visualstudio.com/items?itemName=yini-lang.yini-syntax-highlighting). For Notepad++ and editors that support TextMate grammars, see the [manual installation instructions](https://github.com/YINI-lang/yini-syntax-highlighting#usage).
 
 ---
 
-## Medium demos
+^YINI ≡
 
-These examples demonstrate:
-- Nested sections.
-- Inline objects.
-- Arrays.
-- Sections with spaces in their names.
-
-The Go example also demonstrates default lenient parsing and strict mode. Some JavaScript and TypeScript examples demonstrate additional parser options such as metadata or options objects.
-
-### Go
-- **Go 1.22+**:
-  [/go/medium](./go/medium/)
-
-### Python
-- **Python 3.10+**:
-  [/python/medium](./python/medium/)
-
-### JavaScript
-- **JavaScript (CommonJS)** (using `require`):
-  [/js-cjs/medium](./js-cjs/medium/)
-- **JavaScript (ESM)** (using `import`):
-  [/js-esm/medium](./js-esm/medium/)
-
-### TypeScript
-- **TypeScript (CommonJS)** (compiled to CommonJS):
-  [/ts-cjs/medium](./ts-cjs/medium/)
-- **TypeScript (ESM)** (using `import`):
-  [/ts-esm/medium](./ts-esm/medium/)
-
----
-
-**^YINI = A simple, structured, and human-friendly configuration format.**
-
-- Homepage: [https://yini-lang.org](https://yini-lang.org/?utm_source=github&utm_campaign=yini_demos&utm_medium=referral&utm_content=readme_footer)
-- Spec: https://github.com/YINI-lang/YINI-spec
-- Go Parser: https://github.com/YINI-lang/yini-parser-go
-- TypeScript Parser: https://github.com/YINI-lang/yini-parser-typescript
-- Python Parser: https://github.com/YINI-lang/yini-parser-python
+- [YINI homepage](https://yini-lang.org/?utm_source=github&utm_campaign=yini_demos&utm_content=readme_footer&utm_medium=referral)
+- [Go parser](https://github.com/YINI-lang/yini-parser-go)
+- [Python parser](https://github.com/YINI-lang/yini-parser-python)
+- [PHP parser](https://github.com/YINI-lang/yini-parser-php)
+- [JavaScript and TypeScript parser](https://github.com/YINI-lang/yini-parser-typescript)
