@@ -35,7 +35,7 @@ Explore a larger `settings.yini` file with nested sections, arrays, inline objec
 | --- | --- | --- |
 | Go | Go 1.22+ | [`yini-parser-go` v1.0.0-beta.1](https://github.com/YINI-lang/yini-parser-go) |
 | Python | Python 3.10+ | [`yini-parser` 1.0.0rc2](https://pypi.org/project/yini-parser/1.0.0rc2/) |
-| PHP | 64-bit PHP 8.3+ with `mbstring`, Composer, and Git | [`yini-lang/yini-parser-php` 0.1.0](https://github.com/YINI-lang/yini-parser-php/tree/v0.1.0) |
+| PHP | 64-bit PHP 8.3+ with `mbstring` and Composer | [`yini-lang/yini-parser-php` 0.1.0](https://packagist.org/packages/yini-lang/yini-parser-php) |
 | JavaScript and TypeScript | Node.js 20+ | [`yini-parser` 2.0.0](https://www.npmjs.com/package/yini-parser/v/2.0.0) |
 
 ---

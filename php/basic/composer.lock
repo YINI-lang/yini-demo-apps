@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "068e7bebff3e19990f6c8a607a31a890",
+    "content-hash": "6cc109399ed574e3911b1c5299eb7a66",
     "packages": [
         {
             "name": "antlr/antlr4-php-runtime",
@@ -59,7 +59,8 @@
                 "issues": "https://github.com/antlr/antlr-php-runtime/issues",
                 "source": "https://github.com/antlr/antlr-php-runtime/tree/0.10.0"
             },
-            "time": "2026-08-15T19:53:16+00:00"
+            "time": "2026-08-15T19:53:16+00:00",
+            "published-time": "2026-08-16T00:40:13+00:00"
         },
         {
             "name": "psr/log",
@@ -109,7 +110,8 @@
             "support": {
                 "source": "https://github.com/php-fig/log/tree/3.0.2"
             },
-            "time": "2024-09-11T13:17:53+00:00"
+            "time": "2024-09-11T13:17:53+00:00",
+            "published-time": "2024-09-11T13:21:14+00:00"
         },
         {
             "name": "yini-lang/yini-parser-php",
@@ -118,6 +120,12 @@
                 "type": "git",
                 "url": "https://github.com/YINI-lang/yini-parser-php.git",
                 "reference": "4a0bac8ed4a98424e23ec70f19297ced738a5a06"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/YINI-lang/yini-parser-php/zipball/4a0bac8ed4a98424e23ec70f19297ced738a5a06",
+                "reference": "4a0bac8ed4a98424e23ec70f19297ced738a5a06",
+                "shasum": ""
             },
             "require": {
                 "antlr/antlr4-php-runtime": "^0.10",
@@ -134,31 +142,17 @@
                     "Yini\\": "src/"
                 }
             },
-            "autoload-dev": {
-                "psr-4": {
-                    "Yini\\Tests\\": "tests/"
-                }
-            },
-            "archive": {
-                "exclude": [
-                    "/.github",
-                    "/.phpunit.cache",
-                    "/.yini-test-deps",
-                    "/build",
-                    "/grammar/v1.0.0-rc.7/.antlr",
-                    "/libs/antlr4/*.jar",
-                    "/tests",
-                    "/tools",
-                    "/vendor",
-                    "/phpunit.xml.dist",
-                    "/Taskfile.yml"
-                ]
-            },
+            "notification-url": "https://packagist.org/downloads/",
             "license": [
                 "MIT"
             ],
             "description": "YINI configuration parser for PHP",
-            "time": "2026-12-26T23:36:42+00:00"
+            "support": {
+                "issues": "https://github.com/YINI-lang/yini-parser-php/issues",
+                "source": "https://github.com/YINI-lang/yini-parser-php/tree/v0.1.0"
+            },
+            "time": "2026-12-26T23:41:28+00:00",
+            "published-time": "2026-12-27T22:14:16+00:00"
         }
     ],
     "packages-dev": [],
@@ -169,5 +163,5 @@
     "prefer-lowest": false,
     "platform": {},
     "platform-dev": {},
-    "plugin-api-version": "2.6.0"
+    "plugin-api-version": "2.11.0"
 }

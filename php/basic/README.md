@@ -20,7 +20,7 @@ In `php.ini`, set `extension_dir` to the full path of your PHP installation's `e
 composer install
 ```
 
-The demo pins `yini-lang/yini-parser-php` to version `0.1.0`. Composer uses Git to fetch the `v0.1.0` tag from GitHub. You need Git and access to the parser repository.
+The demo pins `yini-lang/yini-parser-php` to version `0.1.0`. Composer downloads this version from [Packagist](https://packagist.org/packages/yini-lang/yini-parser-php).
 
 ### Run the Example
 
